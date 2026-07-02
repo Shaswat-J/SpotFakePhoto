@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Spot The Fake Photo</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📸 Spot The Fake Photo</h1>
+
+<video id="video" autoplay playsinline></video>
+
+<canvas id="canvas" style="display:none;"></canvas>
+
+<button id="capture">
+Capture & Analyze
+</button>
+
+<div id="loading">
+Analyzing...
+</div>
+
+<div id="result">
+
+<h2 id="label"></h2>
+
+<p id="score"></p>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
